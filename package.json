@@ -31,7 +31,7 @@
 	},
 	"dependencies": {
 		"await-fs": "^1.0.0",
-		"cheerio": "^1.0.0-rc.2",
+		"cheerio": "^1.2.0",
 		"download": "^6.2.5",
 		"make-dir": "^1.2.0",
 		"progress": "^2.0.0",
